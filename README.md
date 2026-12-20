@@ -1,4 +1,5 @@
 - Experiment.py is the code of our research.
 - Images content ten test images we used in our research.
+- 下方為新的實驗資料，兩個檔案實驗都要用到
 - BOSSbase 1.01 原始壓縮檔：[https://dde.binghamton.edu/download/](https://dde.binghamton.edu/download/)
 - USC-SIPI Image Database 彩色照片檔: [https://drive.google.com/drive/folders/1OaogS1s8Wj0xNWhA3e5pnQbd7I4_1ph9?usp=sharing](https://drive.google.com/drive/folders/1OaogS1s8Wj0xNWhA3e5pnQbd7I4_1ph9?usp=drive_link))
